@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta name="description" content="Nunna Raj Kumar is a Web Accessibility Engineer in the United Kingdom. WCAG 2.x, WAI-ARIA, and front-end accessibility remediation across web and mobile."/>
+  <meta name="theme-color" content="#004e9f"/>
+  <title>Nunna Raj Kumar — Web Accessibility Engineer</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "inverse-surface": "#303032",
+            "primary": "#004e9f",
+            "tertiary-container": "#af4900",
+            "on-secondary-container": "#626265",
+            "surface-tint": "#005cba",
+            "error-container": "#ffdad6",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "background": "#fcf8fb",
+            "inverse-primary": "#aac7ff",
+            "surface-variant": "#e4e2e4",
+            "tertiary": "#883700",
+            "primary-container": "#0066cc",
+            "on-surface-variant": "#414753",
+            "surface-bright": "#fcf8fb",
+            "on-primary-fixed-variant": "#00458e",
+            "secondary-fixed": "#e4e2e5",
+            "on-secondary-fixed": "#1b1b1e",
+            "surface-container-high": "#eae7ea",
+            "secondary": "#5e5e61",
+            "secondary-container": "#e1dfe2",
+            "on-tertiary-fixed": "#341100",
+            "on-tertiary-fixed-variant": "#793000",
+            "surface-container-highest": "#e4e2e4",
+            "surface": "#fcf8fb",
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#ffe3d6",
+            "on-surface": "#1b1b1d",
+            "outline-variant": "#c1c6d5",
+            "inverse-on-surface": "#f3f0f2",
+            "on-background": "#1b1b1d",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed-dim": "#ffb692",
+            "on-primary-container": "#dfe8ff",
+            "outline": "#727784",
+            "tertiary-fixed": "#ffdbcb",
+            "secondary-fixed-dim": "#c7c6c9",
+            "surface-container": "#f0edef",
+            "primary-fixed": "#d7e3ff",
+            "primary-fixed-dim": "#aac7ff",
+            "on-secondary-fixed-variant": "#464649",
+            "surface-container-low": "#f6f3f5",
+            "error": "#ba1a1a",
+            "on-primary": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#001b3e",
+            "surface-dim": "#dcd9dc"
+          },
+          borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          spacing: {
+            "margin": "2rem",
+            "margin-mobile": "1.25rem",
+            "margin-desktop": "4rem",
+            "gutter-mobile": "1rem",
+            "space-xs": "0.25rem",
+            "gutter-desktop": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem"
+          },
+          fontFamily: {
+            "headline-sm": ["Inter"],
+            "headline-md": ["Inter"],
+            "display-xl": ["Inter"],
+            "display-lg": ["Inter"],
+            "display-xl-mobile": ["Inter"],
+            "body-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "display-lg-mobile": ["Inter"],
+            "label-md": ["Inter"],
+            "label-sm": ["JetBrains Mono"],
+            "code-sm": ["JetBrains Mono"],
+            "code-md": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "headline-lg": ["Inter"]
+          },
+          fontSize: {
+            "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "500" }],
+            "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.015em", fontWeight: "600" }],
+            "display-xl": ["80px", { lineHeight: "88px", letterSpacing: "-0.035em", fontWeight: "700" }],
+            "display-lg": ["56px", { lineHeight: "64px", letterSpacing: "-0.03em", fontWeight: "600" }],
+            "display-xl-mobile": ["44px", { lineHeight: "52px", letterSpacing: "-0.025em", fontWeight: "700" }],
+            "body-lg": ["18px", { lineHeight: "28px", letterSpacing: "-0.005em", fontWeight: "400" }],
+            "body-sm": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }],
+            "display-lg-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "600" }],
+            "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "500" }],
+            "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.04em", fontWeight: "600" }],
+            "code-sm": ["12px", { lineHeight: "18px", letterSpacing: "0em", fontWeight: "500" }],
+            "code-md": ["14px", { lineHeight: "22px", letterSpacing: "-0.01em", fontWeight: "500" }],
+            "body-md": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }],
+            "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "600" }]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @layer base {
+      html, body { margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+      p, h1, h2, h3, h4, ul, ol, dl, dd, figure, pre { margin-top: 0; margin-bottom: 0; }
+      section[id],
+      main h2 {
+        scroll-margin-top: 5.5rem;
+      }
+      html { color-scheme: light; }
+    }
+
+    :focus-visible {
+      outline: 3px solid #004e9f;
+      outline-offset: 3px;
+    }
+
+    .focus-ring:focus {
+      outline: none;
+    }
+    .focus-ring:focus-visible {
+      outline: 3px solid #004e9f;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -100px;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      background: #004e9f;
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      top: 1rem;
+      outline: 3px solid #004e9f;
+      outline-offset: 3px;
+    }
+
+    dialog.mobile-nav {
+      border: none;
+      padding: 0;
+      margin: 0;
+      max-width: none;
+      width: min(24rem, 100vw);
+      height: 100vh;
+      height: 100dvh;
+      margin-left: auto;
+      background: #ffffff;
+      box-shadow: -8px 0 32px rgba(0, 0, 0, 0.12);
+    }
+    dialog.mobile-nav::backdrop {
+      background: rgba(27, 27, 29, 0.5);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (prefers-contrast: more) {
+      body { background: #ffffff; color: #000000; }
+      .bg-surface-container-lowest,
+      .bg-surface-container-low,
+      .bg-surface-container { border: 1px solid #1b1b1d; }
+      :focus-visible,
+      .skip-link:focus {
+        outline-width: 4px;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .card-lift {
+        transition: transform 200ms ease, box-shadow 200ms ease;
+      }
+      .card-lift:hover,
+      .card-lift:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      }
+    }
+  </style>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed" id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="fixed top-0 left-0 right-0 z-40 h-16 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-16 max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop flex items-center justify-between gap-space-md min-w-0">
+      <a class="group flex items-baseline min-h-11 min-w-0 focus-ring rounded" href="#top">
+        <span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">NRK.</span><span class="hidden lg:inline font-headline-sm text-headline-sm text-on-surface-variant font-semibold tracking-tight">Web Accessibility</span>
+        <span class="sr-only">Nunna Raj Kumar, home</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:block">
+        <ul class="flex flex-nowrap items-center gap-1 bg-surface-container-low p-1 rounded-xl list-none m-0" role="list">
+          <li><a class="nav-link inline-flex items-center min-h-11 px-space-md py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-ring" href="#about">About</a></li>
+          <li><a class="nav-link inline-flex items-center min-h-11 px-space-md py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-ring" href="#how-i-work">How I work</a></li>
+          <li><a class="nav-link inline-flex items-center min-h-11 px-space-md py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-ring" href="#skills">Skills</a></li>
+          <li><a class="nav-link inline-flex items-center min-h-11 px-space-md py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-ring" href="#project">Project</a></li>
+          <li><a class="nav-link inline-flex items-center min-h-11 px-space-md py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-ring" href="#experience">Experience</a></li>
+          <li><a class="nav-link inline-flex items-center min-h-11 px-space-md py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface focus-ring" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button aria-controls="mobile-menu" aria-expanded="false" aria-haspopup="dialog" class="lg:hidden inline-flex items-center justify-center gap-2 min-h-11 px-3 rounded-lg text-on-surface hover:bg-surface-container focus-ring shrink-0" id="menu-button" type="button">
+        <svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <dialog aria-labelledby="mobile-menu-title" class="mobile-nav" id="mobile-menu">
+    <div class="flex items-center justify-between h-16 px-margin-mobile border-b border-outline-variant">
+      <h2 class="font-headline-sm text-headline-sm font-semibold" id="mobile-menu-title">Menu</h2>
+      <button class="inline-flex items-center justify-center gap-2 min-h-11 px-3 rounded-lg hover:bg-surface-container focus-ring" id="menu-close" type="button">
+        <svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+        Close
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <ul class="flex flex-col p-space-md gap-1 list-none m-0" role="list">
+        <li><a class="flex items-center min-h-11 px-space-md rounded-lg font-label-md text-on-surface hover:bg-surface-container-low focus-ring" href="#about">About</a></li>
+        <li><a class="flex items-center min-h-11 px-space-md rounded-lg font-label-md text-on-surface hover:bg-surface-container-low focus-ring" href="#how-i-work">How I work</a></li>
+        <li><a class="flex items-center min-h-11 px-space-md rounded-lg font-label-md text-on-surface hover:bg-surface-container-low focus-ring" href="#skills">Skills</a></li>
+        <li><a class="flex items-center min-h-11 px-space-md rounded-lg font-label-md text-on-surface hover:bg-surface-container-low focus-ring" href="#project">Project</a></li>
+        <li><a class="flex items-center min-h-11 px-space-md rounded-lg font-label-md text-on-surface hover:bg-surface-container-low focus-ring" href="#experience">Experience</a></li>
+        <li><a class="flex items-center min-h-11 px-space-md rounded-lg font-label-md text-on-surface hover:bg-surface-container-low focus-ring" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </dialog>
+
+  <main class="w-full pt-16 bg-background min-h-screen" id="main-content">
+
+    <section aria-labelledby="page-title" class="relative w-full overflow-hidden pt-10 pb-16 lg:pt-16 lg:pb-20">
+      <div aria-hidden="true" class="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[520px] bg-gradient-to-b from-primary-fixed/40 via-surface-tint/10 to-transparent blur-3xl pointer-events-none -z-10 rounded-full"></div>
+      <div class="w-full max-w-[1360px] min-w-0 mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+          <div class="lg:col-span-6 min-w-0 text-center lg:text-left">
+            <p class="inline-block max-w-full px-space-md py-1.5 rounded-full bg-surface-container-lowest shadow-[0_2px_12px_rgba(0,0,0,0.04)] mb-space-lg font-label-sm text-label-sm uppercase tracking-wide text-on-surface-variant font-semibold">
+              United Kingdom · WCAG 2.x · WAI-ARIA
+            </p>
+            <h1 class="font-display-xl text-[36px] leading-[44px] sm:text-display-xl-mobile md:text-[56px] md:leading-[64px] tracking-tight text-on-surface font-bold max-w-full" id="page-title">
+              Nunna Raj Kumar
+            </h1>
+            <p class="mt-space-sm font-headline-md text-headline-md text-primary">
+              Web Accessibility Engineer
+            </p>
+            <p class="mt-space-lg font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto lg:mx-0 leading-relaxed">
+              I evaluate web and mobile products against WCAG 2.x and WAI-ARIA, then contribute practical HTML, CSS and JavaScript fixes — with clear reports for both engineers and non-technical teams.
+            </p>
+            <div class="mt-space-xl flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-space-md w-full">
+              <a class="w-full sm:w-auto min-h-12 px-space-xl py-3 rounded-full bg-primary text-on-primary font-label-md text-label-md inline-flex items-center justify-center gap-space-xs shadow-[0_8px_24px_rgba(0,78,159,0.22)] hover:bg-on-primary-fixed-variant focus-ring" href="#experience">
+                View experience
+              </a>
+              <a class="w-full sm:w-auto min-h-12 px-space-xl py-3 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md inline-flex items-center justify-center gap-space-xs shadow-[0_2px_12px_rgba(0,0,0,0.05)] hover:bg-surface-container focus-ring" href="#contact">
+                Contact me
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6 min-w-0">
+            <figure class="m-0">
+              <img alt="Portrait of Nunna Raj Kumar" class="w-full max-w-[20rem] sm:max-w-[22rem] h-auto mx-auto" decoding="async" fetchpriority="high" height="1024" src="assets/raj-kumar-html-landmarks.png" width="575"/>
+              <figcaption class="mt-space-md text-center max-w-[22rem] mx-auto" id="landmark-caption">
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Mapped to HTML landmarks — the same document regions this page uses.
+                </p>
+                <ul class="mt-space-sm flex flex-wrap justify-center gap-space-xs list-none p-0" role="list">
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;body&gt;</code></li>
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;head&gt;</code></li>
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;header&gt;</code></li>
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;nav&gt;</code></li>
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;main&gt;</code></li>
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;article&gt;</code></li>
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;aside&gt;</code></li>
+                  <li><code class="inline-block px-2 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-sm text-code-sm">&lt;footer&gt;</code></li>
+                </ul>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <ul class="mt-space-xl w-full grid grid-cols-1 sm:grid-cols-3 gap-space-md list-none p-0" role="list">
+          <li class="p-space-md rounded-2xl bg-surface-container-lowest/80 shadow-[0_2px_10px_rgba(0,0,0,0.02)] text-center">
+            <p class="font-code-md text-code-md text-primary font-bold">4 years</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Accessibility testing and remediation</p>
+          </li>
+          <li class="p-space-md rounded-2xl bg-surface-container-lowest/80 shadow-[0_2px_10px_rgba(0,0,0,0.02)] text-center">
+            <p class="font-code-md text-code-md text-primary font-bold">5 platforms</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Web, Windows, macOS, iOS, Android</p>
+          </li>
+          <li class="p-space-md rounded-2xl bg-surface-container-lowest/80 shadow-[0_2px_10px_rgba(0,0,0,0.02)] text-center">
+            <p class="font-code-md text-code-md text-primary font-bold">Enterprise clients</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Microsoft, Google and Level Access</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="w-full py-16 lg:py-20 bg-surface-container-low" id="about">
+      <div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop">
+        <p class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold m-0">About</p>
+        <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mt-space-xs">What I bring to a team</h2>
+        <div class="mt-space-lg grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+          <div class="lg:col-span-8 space-y-space-md font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            <p class="m-0">
+              Web accessibility specialist with hands-on experience evaluating web and mobile applications against WCAG 2.x and WAI-ARIA, using established testing methodologies and assistive technologies (JAWS, NVDA, VoiceOver, TalkBack) to identify barriers and contribute accessible, practical code-level fixes. Comfortable working across HTML, CSS and JavaScript to support remediation, and documenting findings clearly for both technical and non-technical audiences.
+            </p>
+            <p class="m-0">
+              Experienced collaborating with product, design and engineering throughout the project lifecycle to build inclusive experiences from the ground up, rather than retrofitting fixes late. Curious and detail-oriented, with a track record of contributing to accessibility training materials, tooling and standards, and mentoring others as they build accessibility knowledge.
+            </p>
+          </div>
+          <aside class="lg:col-span-4 p-space-lg rounded-3xl bg-surface-container-lowest shadow-[0_2px_16px_rgba(0,0,0,0.03)]" aria-labelledby="aside-credentials">
+            <h3 class="font-headline-sm text-headline-sm font-bold text-on-surface m-0" id="aside-credentials">At a glance</h3>
+            <dl class="mt-space-md space-y-space-sm m-0">
+              <div>
+                <dt class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Certifications</dt>
+                <dd class="font-body-sm text-body-sm text-on-surface mt-0.5 ml-0">DHS Trusted Tester · JAWS · Wix Accessibility Specialist</dd>
+              </div>
+              <div>
+                <dt class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">In progress</dt>
+                <dd class="font-body-sm text-body-sm text-on-surface mt-0.5 ml-0">IAAP CPACC · IAAP WAS</dd>
+              </div>
+              <div>
+                <dt class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Languages</dt>
+                <dd class="font-body-sm text-body-sm text-on-surface mt-0.5 ml-0">English (fluent) · Telugu (native)</dd>
+              </div>
+              <div>
+                <dt class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Education</dt>
+                <dd class="font-body-sm text-body-sm text-on-surface mt-0.5 ml-0">M.Tech, Structural Engineering (2024) · B.Tech, Civil Engineering (2021)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full py-16 lg:py-20 bg-surface" id="how-i-work">
+      <div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+          <div>
+            <p class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold m-0">How I work</p>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mt-space-xs">From barrier to a fix you can ship</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs max-w-xl m-0">
+              A small form example of the gap I look for: missing names, unusable controls, and the semantic HTML I recommend instead. The inaccessible version is inert, so it never sits in the tab order.
+            </p>
+          </div>
+          <div class="bg-surface-container p-1 rounded-full inline-flex items-center shrink-0 self-start md:self-auto" role="tablist" aria-label="Form example" aria-orientation="horizontal">
+            <button aria-controls="panel-fail" aria-selected="false" class="tab-btn min-h-11 px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface focus-ring" id="tab-fail" role="tab" tabindex="-1" type="button">
+              Common failures
+            </button>
+            <button aria-controls="panel-pass" aria-selected="true" class="tab-btn min-h-11 px-space-md py-2 rounded-full bg-surface-container-lowest text-primary font-semibold shadow-sm font-label-md text-label-md focus-ring" id="tab-pass" role="tab" tabindex="0" type="button">
+              Remediated
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+          <div class="lg:col-span-6 bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl shadow-[0_4px_24px_rgba(0,0,0,0.04)]">
+            <div id="panel-fail" role="tabpanel" aria-labelledby="tab-fail" hidden>
+              <p class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-error-container m-0 mb-space-md">
+                Example only — these controls are disabled so they are not in the tab order
+              </p>
+              <div class="space-y-space-md" inert>
+                <div class="space-y-1">
+                  <div class="font-body-sm text-[#5c5c63] text-[14px]">Full name</div>
+                  <input class="w-full h-11 px-3 bg-[#F0F0F2] text-[#6b6b70] rounded text-sm" placeholder="type your name..." tabindex="-1" type="text"/>
+                </div>
+                <div class="space-y-1">
+                  <div class="font-body-sm text-[#5c5c63] text-[14px]">Platform</div>
+                  <div class="flex gap-2">
+                    <div class="px-3 py-2 bg-[#EAEAEA] text-[#5c5c63] rounded text-sm">Web</div>
+                    <div class="px-3 py-2 bg-[#DCDCDC] text-[#3d3d42] rounded text-sm font-bold">Mobile</div>
+                  </div>
+                </div>
+                <div class="w-full py-2.5 bg-[#8FAECB] text-white text-center rounded font-medium text-sm">Submit</div>
+              </div>
+              <ul class="mt-space-md p-space-sm rounded-xl bg-error-container text-on-error-container font-body-sm text-body-sm space-y-1 m-0 pl-6">
+                <li>No programmatic <code>&lt;label&gt;</code> (WCAG 1.3.1, 4.1.2)</li>
+                <li>Faux controls built with <code>&lt;div&gt;</code> — not in the tab order (2.1.1)</li>
+                <li>Placeholder-only instruction and weak contrast (1.4.3, 3.3.2)</li>
+              </ul>
+            </div>
+
+            <div id="panel-pass" role="tabpanel" aria-labelledby="tab-pass">
+              <p class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-primary m-0 mb-space-md">
+                Working pattern — labels, keyboard, and a status message
+              </p>
+              <form class="space-y-space-md" id="demo-form">
+                <div class="space-y-1.5">
+                  <label class="block font-headline-sm text-[16px] font-semibold text-on-surface" for="fullNameInput">
+                    Full name <span aria-hidden="true" class="text-error">*</span>
+                    <span class="sr-only">(required)</span>
+                  </label>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant m-0" id="name-hint">Used to address you in the confirmation.</p>
+                  <input aria-describedby="name-hint" autocomplete="name" class="w-full min-h-12 px-space-md bg-surface-container-lowest border-2 border-outline rounded-xl font-body-md text-on-surface focus-ring" id="fullNameInput" required type="text"/>
+                </div>
+                <fieldset class="space-y-2 border-0 p-0 m-0">
+                  <legend class="font-headline-sm text-[16px] font-semibold text-on-surface px-0">Platform to audit</legend>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+                    <label class="flex items-center gap-space-sm p-3 min-h-12 rounded-xl bg-surface-container-low border-2 border-transparent has-[:checked]:border-primary has-[:checked]:bg-primary-fixed/40 has-[:focus-visible]:border-primary cursor-pointer">
+                      <input class="w-5 h-5 accent-primary focus-ring" name="platform" type="radio" value="web"/>
+                      <span>
+                        <span class="block font-label-md text-label-md font-semibold text-on-surface">Web</span>
+                        <span class="block font-body-sm text-body-sm text-on-surface-variant">Browser-based product</span>
+                      </span>
+                    </label>
+                    <label class="flex items-center gap-space-sm p-3 min-h-12 rounded-xl bg-surface-container-low border-2 border-transparent has-[:checked]:border-primary has-[:checked]:bg-primary-fixed/40 has-[:focus-visible]:border-primary cursor-pointer">
+                      <input checked class="w-5 h-5 accent-primary focus-ring" name="platform" type="radio" value="mobile"/>
+                      <span>
+                        <span class="block font-label-md text-label-md font-semibold text-on-surface">Mobile</span>
+                        <span class="block font-body-sm text-body-sm text-on-surface-variant">iOS or Android</span>
+                      </span>
+                    </label>
+                  </div>
+                </fieldset>
+                <button class="w-full min-h-12 px-space-lg rounded-xl bg-primary text-on-primary font-label-md text-label-md font-semibold inline-flex items-center justify-center gap-space-xs hover:bg-on-primary-fixed-variant focus-ring" type="submit">
+                  Submit example
+                </button>
+                <p aria-atomic="true" aria-live="polite" class="font-body-sm text-body-sm text-on-surface m-0 min-h-5" id="form-status" role="status"></p>
+              </form>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-inverse-surface rounded-3xl p-space-lg md:p-space-xl text-inverse-on-surface shadow-[0_4px_24px_rgba(0,0,0,0.06)]">
+            <div class="flex items-center justify-between pb-space-md mb-space-md border-b border-white/15">
+              <p class="font-label-sm text-label-sm text-outline-variant m-0">markup-example.html</p>
+              <p class="font-label-sm text-label-sm text-inverse-primary uppercase tracking-widest m-0" id="code-caption">Remediated pattern</p>
+            </div>
+            <pre aria-labelledby="code-caption" class="overflow-x-auto p-space-md rounded-2xl text-[13px] leading-relaxed font-code-sm whitespace-pre-wrap break-words m-0" id="code-snippet" tabindex="0"><code id="code-pass">&lt;label for="fullNameInput"&gt;Full name&lt;/label&gt;
+&lt;p id="name-hint"&gt;
+  Used to address you in the confirmation.
+&lt;/p&gt;
+&lt;input id="fullNameInput" type="text"
+  required aria-describedby="name-hint" /&gt;
+
+&lt;fieldset&gt;
+  &lt;legend&gt;Platform to audit&lt;/legend&gt;
+  &lt;label&gt;
+    &lt;input type="radio" name="platform" value="web"&gt;
+    Web
+  &lt;/label&gt;
+  &lt;label&gt;
+    &lt;input type="radio" name="platform" value="mobile"&gt;
+    Mobile
+  &lt;/label&gt;
+&lt;/fieldset&gt;
+
+&lt;button type="submit"&gt;Submit example&lt;/button&gt;
+&lt;p role="status" aria-live="polite"&gt;&lt;/p&gt;</code><code class="hidden" id="code-fail">&lt;!-- Missing label, name, and role --&gt;
+&lt;div&gt;Full name&lt;/div&gt;
+&lt;input type="text"
+  placeholder="type your name..."&gt;
+
+&lt;!-- Divs are not radio buttons --&gt;
+&lt;div onclick="select('web')"&gt;Web&lt;/div&gt;
+&lt;div onclick="select('mobile')"&gt;Mobile&lt;/div&gt;
+
+&lt;!-- Not a button; not keyboard operable --&gt;
+&lt;div onclick="submit()"&gt;Submit&lt;/div&gt;</code></pre>
+            <p class="mt-space-md pt-space-md border-t border-white/15 font-code-sm text-code-sm text-outline-variant m-0">
+              Prefer native HTML. Add ARIA only when the native control cannot express the pattern.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full py-16 lg:py-20 bg-surface-container-low" id="skills">
+      <div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop">
+        <p class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold m-0">Skills</p>
+        <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mt-space-xs">Standards, tools and platforms I use</h2>
+        <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs max-w-xl m-0">
+          Automated scans are a starting point. Findings are confirmed with keyboard and screen-reader testing, then written up as fixes a developer can apply.
+        </p>
+
+        <div class="mt-space-xl grid grid-cols-1 md:grid-cols-12 gap-space-lg">
+          <article class="md:col-span-7 bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <h3 class="font-headline-md text-headline-md text-on-surface font-bold m-0">Assistive technologies</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs m-0">Manual testing with the screen readers teams actually use.</p>
+            <ul class="mt-space-lg grid grid-cols-1 sm:grid-cols-2 gap-space-sm list-none p-0 m-0" role="list">
+              <li class="p-space-sm rounded-xl bg-surface-container-low"><span class="font-code-sm text-code-sm font-semibold text-on-surface">JAWS</span><span class="block font-body-sm text-body-sm text-on-surface-variant">Windows</span></li>
+              <li class="p-space-sm rounded-xl bg-surface-container-low"><span class="font-code-sm text-code-sm font-semibold text-on-surface">NVDA</span><span class="block font-body-sm text-body-sm text-on-surface-variant">Windows</span></li>
+              <li class="p-space-sm rounded-xl bg-surface-container-low"><span class="font-code-sm text-code-sm font-semibold text-on-surface">Narrator</span><span class="block font-body-sm text-body-sm text-on-surface-variant">Windows</span></li>
+              <li class="p-space-sm rounded-xl bg-surface-container-low"><span class="font-code-sm text-code-sm font-semibold text-on-surface">VoiceOver</span><span class="block font-body-sm text-body-sm text-on-surface-variant">macOS and iOS</span></li>
+              <li class="p-space-sm rounded-xl bg-surface-container-low"><span class="font-code-sm text-code-sm font-semibold text-on-surface">TalkBack</span><span class="block font-body-sm text-body-sm text-on-surface-variant">Android</span></li>
+            </ul>
+          </article>
+
+          <article class="md:col-span-5 bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <h3 class="font-headline-md text-headline-md text-on-surface font-bold m-0">Standards</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs m-0">Criteria I map findings to in reports.</p>
+            <ul class="mt-space-lg space-y-space-sm font-body-md text-body-md text-on-surface m-0 pl-5">
+              <li>WCAG 2.0 / 2.1 / 2.2 (A, AA)</li>
+              <li>Section 508</li>
+              <li>EN 301 549</li>
+              <li>ADA</li>
+              <li>European Accessibility Act</li>
+            </ul>
+          </article>
+
+          <article class="md:col-span-4 bg-surface-container-lowest rounded-3xl p-space-lg shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <h3 class="font-headline-sm text-headline-sm font-bold text-on-surface m-0">Testing tools</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm m-0">Axe, WAVE, ANDI, Accessibility Insights — plus keyboard and screen-reader passes.</p>
+          </article>
+
+          <article class="md:col-span-4 bg-surface-container-lowest rounded-3xl p-space-lg shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <h3 class="font-headline-sm text-headline-sm font-bold text-on-surface m-0">Web technologies</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm m-0">HTML, CSS, JavaScript, and WAI-ARIA — identifying issues and contributing accessible code fixes.</p>
+          </article>
+
+          <article class="md:col-span-4 bg-surface-container-lowest rounded-3xl p-space-lg shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <h3 class="font-headline-sm text-headline-sm font-bold text-on-surface m-0">How I report</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm m-0">Clear defect write-ups, actionable remediation, and contributions to training materials and team standards. Agile / Scrum with product, design and engineering.</p>
+          </article>
+
+          <article class="md:col-span-4 bg-surface-container-lowest rounded-3xl p-space-lg shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <p class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold m-0">Certified</p>
+            <h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mt-1 m-0">DHS Trusted Tester</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-2 m-0">US Department of Homeland Security Trusted Tester process.</p>
+          </article>
+
+          <article class="md:col-span-4 bg-surface-container-lowest rounded-3xl p-space-lg shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <p class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold m-0">Certified</p>
+            <h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mt-1 m-0">JAWS Certification</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-2 m-0">Screen-reader testing with JAWS on Windows.</p>
+          </article>
+
+          <article class="md:col-span-4 bg-surface-container-lowest rounded-3xl p-space-lg shadow-[0_2px_16px_rgba(0,0,0,0.03)]">
+            <p class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold m-0">Certified</p>
+            <h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mt-1">Wix Accessibility Specialist</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Certified. IAAP CPACC and WAS are in progress.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full py-16 lg:py-20 bg-surface" id="project">
+      <div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+          <div class="lg:col-span-7 space-y-space-lg">
+            <div>
+              <p class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold m-0">Project</p>
+              <p class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold uppercase mt-space-sm">January 2026</p>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mt-space-xs">
+              Parishudha Grandham
+              <span class="block font-headline-md text-headline-md text-primary font-medium mt-1">Telugu Bible — Android app</span>
+            </h2>
+            </div>
+            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed m-0">
+              A self-built Android app on Google Play, designed with accessibility in mind. 5,000+ downloads and a 4.8-star rating, with no paid marketing.
+            </p>
+            <ul class="grid grid-cols-2 gap-space-md list-none p-0 m-0" role="list">
+              <li class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm">
+                <p class="font-display-lg-mobile text-display-lg-mobile font-bold text-primary m-0">5,000+</p>
+                <p class="font-body-sm text-body-sm text-on-surface-variant font-medium mt-1 m-0">Downloads on Google Play</p>
+              </li>
+              <li class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm">
+                <p class="font-display-lg-mobile text-display-lg-mobile font-bold text-primary m-0">4.8 <span class="sr-only">out of 5 stars</span><span aria-hidden="true" class="material-symbols-outlined text-[28px] text-tertiary align-middle" style="font-variation-settings: 'FILL' 1;">star</span></p>
+                <p class="font-body-sm text-body-sm text-on-surface-variant font-medium mt-1 m-0">User rating</p>
+              </li>
+            </ul>
+            <ul class="space-y-space-sm list-none p-0 m-0" role="list">
+              <li class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest">
+                <span aria-hidden="true" class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">check_circle</span>
+                <span class="font-body-md text-body-md text-on-surface">Built as a personal product: design, implementation and Play Store release.</span>
+              </li>
+              <li class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest">
+                <span aria-hidden="true" class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">check_circle</span>
+                <span class="font-body-md text-body-md text-on-surface">Accessibility considered from the start — including TalkBack-friendly structure and readable typography — rather than added at the end.</span>
+              </li>
+              <li class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest">
+                <span aria-hidden="true" class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">check_circle</span>
+                <span class="font-body-md text-body-md text-on-surface">Telugu scripture reading for a community audience, grown organically to 5,000+ downloads.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-5 lg:sticky lg:top-24">
+            <a aria-label="Open Parishudha Grandham on Google Play (opens in a new tab)" class="card-lift block p-space-lg md:p-space-xl rounded-3xl bg-surface-container-lowest shadow-[0_8px_32px_rgba(0,0,0,0.06)] focus-ring" href="https://play.google.com/store/apps/details?id=com.parishudha.grandham" rel="noopener noreferrer" target="_blank">
+              <p class="font-label-sm text-label-sm uppercase font-bold text-on-surface-variant m-0">Google Play</p>
+              <p class="font-headline-md text-headline-md font-bold text-on-surface mt-space-xs">Open Parishudha Grandham</p>
+              <p class="font-body-md text-body-md text-on-surface-variant mt-space-sm">View the listing, reviews and install page.</p>
+              <p class="mt-space-lg inline-flex items-center min-h-12 px-space-lg rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold">
+                View on Google Play
+              </p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full py-16 lg:py-20 bg-surface-container-low" id="experience">
+      <div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop">
+        <p class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold m-0">Experience</p>
+        <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mt-space-xs">Professional experience</h2>
+        <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs max-w-2xl m-0">
+          High-volume web audits, multi-platform product testing, and advising design and engineering so accessibility lands in the sprint — not after release.
+        </p>
+
+        <div class="relative mt-space-xl max-w-3xl">
+          <div aria-hidden="true" class="absolute left-[15px] top-3 bottom-3 w-0.5 bg-outline-variant"></div>
+          <ol class="relative list-none p-0 space-y-space-xl" role="list">
+          <li class="relative pl-12 sm:pl-14">
+            <span aria-hidden="true" class="absolute left-0 top-1.5 w-8 h-8 rounded-full bg-surface-container-lowest border-4 border-primary"></span>
+            <p class="font-code-sm text-code-sm text-primary font-bold m-0">Jun 2025 – Jun 2026</p>
+            <h3 class="font-headline-md text-headline-md text-on-surface font-bold mt-1">Accessibility Expert</h3>
+            <p class="font-label-md text-label-md text-on-surface-variant m-0">Mobikasa · Client: Level Access · Remote</p>
+            <ul class="mt-space-sm space-y-2 font-body-md text-body-md text-on-surface pl-5 m-0">
+              <li>Evaluated around 140 client websites against WCAG 2.1/2.2, typically on a two-day cycle: test three core pages, then log 30+ defects with code-level remediation guidance.</li>
+              <li>Worked with designers and engineers on practical fixes, and prioritised work by severity and impact so remediation kept moving.</li>
+              <li>Contributed to accessibility training content, refining materials from developer and designer feedback.</li>
+            </ul>
+          </li>
+
+          <li class="relative pl-12 sm:pl-14">
+            <span aria-hidden="true" class="absolute left-0 top-1.5 w-8 h-8 rounded-full bg-surface-container-lowest border-4 border-primary"></span>
+            <p class="font-code-sm text-code-sm text-primary font-bold m-0">Aug 2024 – Jun 2025</p>
+            <h3 class="font-headline-md text-headline-md text-on-surface font-bold mt-1">Software Developer — Accessibility Specialist</h3>
+            <p class="font-label-md text-label-md text-on-surface-variant m-0">HCLTech · Client: Google</p>
+            <ul class="mt-space-sm space-y-2 font-body-md text-body-md text-on-surface pl-5 m-0">
+              <li>Audited five platforms — Web, Windows, macOS, iOS and Android — against WCAG 2.1/2.2 and Google’s Accessibility Rating (GAR).</li>
+              <li>Combined Axe and Accessibility Insights with manual keyboard and screen-reader testing to catch focus issues, traps and incorrect live announcements.</li>
+              <li>Owned the defect lifecycle in Buganizer from discovery through regression sign-off.</li>
+              <li>Embedded accessibility checks into Agile sprints from the start of each feature, rather than treating accessibility as a late gate.</li>
+            </ul>
+          </li>
+
+          <li class="relative pl-12 sm:pl-14">
+            <span aria-hidden="true" class="absolute left-0 top-1.5 w-8 h-8 rounded-full bg-surface-container-lowest border-4 border-primary"></span>
+            <p class="font-code-sm text-code-sm text-primary font-bold m-0">Mar 2022 – Jul 2024</p>
+            <h3 class="font-headline-md text-headline-md text-on-surface font-bold mt-1">System Engineer — Accessibility Test Engineer</h3>
+            <p class="font-label-md text-label-md text-on-surface-variant m-0">Tata Consultancy Services (TCS) · Client: Microsoft</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-1 m-0">Promoted from Assistant System Engineer, March 2022.</p>
+            <ul class="mt-space-sm space-y-2 font-body-md text-body-md text-on-surface pl-5 m-0">
+              <li>Audited core Microsoft applications (including Word and PowerPoint) and enterprise web and Windows products against Microsoft Accessibility Standards (MAS).</li>
+              <li>Validated inclusive behaviour and accessibility-tree mapping with Narrator, plus JAWS and Accessibility Insights, and suggested HTML/CSS/ARIA-level fixes.</li>
+              <li>Advised product, design and engineering on patterns early in feature work, and supported junior engineers on testing methodology.</li>
+            </ul>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full py-16 lg:py-20 bg-surface-container-lowest" id="contact">
+      <div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop">
+        <div class="p-space-xl md:p-16 rounded-3xl bg-surface-container-low text-center">
+          <p class="inline-flex items-center px-space-md py-1 rounded-full bg-surface-container font-label-sm text-label-sm uppercase font-bold text-primary m-0">United Kingdom</p>
+          <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface font-bold tracking-tight max-w-3xl mx-auto leading-none mt-space-md">
+            Let’s talk about accessibility
+          </h2>
+          <p class="mt-space-md font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto m-0">
+            Evaluations, remediation guidance, or embedding accessibility into the way your team already ships. References available upon request.
+          </p>
+          <ul class="mt-space-xl grid grid-cols-1 sm:grid-cols-2 gap-space-md w-full max-w-2xl mx-auto list-none p-0">
+            <li>
+              <a class="card-lift p-space-lg rounded-2xl bg-surface-container-lowest text-on-surface flex items-center gap-space-md text-left min-h-[5.5rem] focus-ring" href="mailto:rajanunna37@outlook.com">
+                <span aria-hidden="true" class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[24px]">mail</span>
+                </span>
+                <span>
+                  <span class="font-label-sm text-label-sm uppercase font-bold text-on-surface-variant block">Email</span>
+                  <span class="font-headline-sm text-[16px] font-semibold text-primary break-all">rajanunna37@outlook.com</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="card-lift p-space-lg rounded-2xl bg-surface-container-lowest text-on-surface flex items-center gap-space-md text-left min-h-[5.5rem] focus-ring" href="https://www.linkedin.com/in/rajkumar-a11y" rel="noopener noreferrer" target="_blank">
+                <span aria-hidden="true" class="w-12 h-12 rounded-xl bg-surface-container text-primary inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[24px]">link</span>
+                </span>
+                <span>
+                  <span class="font-label-sm text-label-sm uppercase font-bold text-on-surface-variant block">LinkedIn</span>
+                  <span class="font-headline-sm text-[16px] font-semibold text-primary">rajkumar-a11y</span>
+                  <span class="sr-only">linkedin.com/in/rajkumar-a11y, opens in a new tab</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="w-full bg-surface-container-lowest py-space-xl border-t border-surface-container">
+    <div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop flex flex-col md:flex-row items-start justify-between gap-space-lg">
+      <div>
+        <p class="font-headline-sm text-headline-sm text-on-surface font-semibold m-0">Nunna Raj Kumar</p>
+        <p class="font-body-sm text-body-sm text-on-surface-variant max-w-md mt-space-xs m-0">
+          Web Accessibility Engineer. This site is built to meet WCAG 2.2 Level AA: skip link, landmarks, labelled controls, visible focus, and no decorative traps in the tab order. If you find a barrier, please <a class="text-primary underline focus-ring rounded" href="mailto:rajanunna37@outlook.com">email me</a>.
+        </p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="flex flex-wrap gap-x-space-lg gap-y-space-sm list-none p-0 m-0 font-label-md text-label-md" role="list">
+          <li><a class="text-on-surface-variant hover:text-on-surface min-h-11 inline-flex items-center focus-ring rounded" href="#about">About</a></li>
+          <li><a class="text-on-surface-variant hover:text-on-surface min-h-11 inline-flex items-center focus-ring rounded" href="#how-i-work">How I work</a></li>
+          <li><a class="text-on-surface-variant hover:text-on-surface min-h-11 inline-flex items-center focus-ring rounded" href="#skills">Skills</a></li>
+          <li><a class="text-on-surface-variant hover:text-on-surface min-h-11 inline-flex items-center focus-ring rounded" href="#project">Project</a></li>
+          <li><a class="text-on-surface-variant hover:text-on-surface min-h-11 inline-flex items-center focus-ring rounded" href="#experience">Experience</a></li>
+          <li><a class="text-on-surface-variant hover:text-on-surface min-h-11 inline-flex items-center focus-ring rounded" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin lg:px-margin-desktop mt-space-lg pt-space-md border-t border-surface-container font-label-sm text-label-sm text-on-surface-variant m-0">
+      © 2026 Nunna Raj Kumar. All rights reserved.
+    </p>
+  </footer>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById("menu-button");
+      var menu = document.getElementById("mobile-menu");
+      var menuClose = document.getElementById("menu-close");
+
+      function openMenu() {
+        if (typeof menu.showModal === "function") {
+          menu.showModal();
+        } else {
+          menu.setAttribute("open", "");
+        }
+        menuBtn.setAttribute("aria-expanded", "true");
+      }
+
+      function closeMenu() {
+        if (menu.open && typeof menu.close === "function") {
+          menu.close();
+        } else {
+          menu.removeAttribute("open");
+        }
+        menuBtn.setAttribute("aria-expanded", "false");
+      }
+
+      menuBtn.addEventListener("click", function () {
+        if (menu.open) closeMenu();
+        else openMenu();
+      });
+      menuClose.addEventListener("click", closeMenu);
+      menu.addEventListener("close", function () {
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+      menu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function (event) {
+          event.preventDefault();
+          var href = link.getAttribute("href");
+          var done = false;
+          function afterClose() {
+            if (done) return;
+            done = true;
+            menu.removeEventListener("close", afterClose);
+            var target = document.querySelector(href);
+            if (target) {
+              requestAnimationFrame(function () {
+                target.scrollIntoView({ block: "start" });
+                var heading = target.querySelector("h2, h1") || target;
+                heading.setAttribute("tabindex", "-1");
+                heading.scrollIntoView({ block: "start" });
+                heading.focus({ preventScroll: true });
+              });
+            }
+            if (history.pushState) history.pushState(null, "", href);
+          }
+          menu.addEventListener("close", afterClose);
+          closeMenu();
+          if (!menu.open) afterClose();
+        });
+      });
+
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+      var codePass = document.getElementById("code-pass");
+      var codeFail = document.getElementById("code-fail");
+      var codeCaption = document.getElementById("code-caption");
+
+      function selectTab(nextTab) {
+        tabs.forEach(function (tab) {
+          var selected = tab === nextTab;
+          tab.setAttribute("aria-selected", selected ? "true" : "false");
+          tab.tabIndex = selected ? 0 : -1;
+          tab.className = selected
+            ? "tab-btn min-h-11 px-space-md py-2 rounded-full bg-surface-container-lowest text-primary font-semibold shadow-sm font-label-md text-label-md focus-ring"
+            : "tab-btn min-h-11 px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface focus-ring";
+          var panel = document.getElementById(tab.getAttribute("aria-controls"));
+          if (panel) panel.hidden = !selected;
+        });
+        var isPass = nextTab.id === "tab-pass";
+        codePass.classList.toggle("hidden", !isPass);
+        codeFail.classList.toggle("hidden", isPass);
+        codeCaption.textContent = isPass ? "Remediated pattern" : "Common failures";
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          selectTab(tab);
+        });
+        tab.addEventListener("keydown", function (event) {
+          var index = tabs.indexOf(tab);
+          var next = index;
+          if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (index + 1) % tabs.length;
+          else if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (index - 1 + tabs.length) % tabs.length;
+          else if (event.key === "Home") next = 0;
+          else if (event.key === "End") next = tabs.length - 1;
+          else return;
+          event.preventDefault();
+          tabs[next].focus();
+          selectTab(tabs[next]);
+        });
+      });
+
+      var form = document.getElementById("demo-form");
+      var status = document.getElementById("form-status");
+      if (form && status) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var name = document.getElementById("fullNameInput").value.trim();
+          var platform = (form.querySelector('input[name="platform"]:checked') || {}).value || "the selected platform";
+          status.textContent = "Example submitted for " + name + ". Platform: " + platform + ".";
+        });
+      }
+
+      var navLinks = document.querySelectorAll(".nav-link");
+      var sections = ["about", "how-i-work", "skills", "project", "experience", "contact"]
+        .map(function (id) { return document.getElementById(id); })
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window && navLinks.length) {
+        var visible = {};
+        function paintNav() {
+          var bestId = null;
+          var bestRatio = 0;
+          Object.keys(visible).forEach(function (id) {
+            if (visible[id] > bestRatio) {
+              bestRatio = visible[id];
+              bestId = id;
+            }
+          });
+          navLinks.forEach(function (link) {
+            var active = bestId && link.getAttribute("href") === "#" + bestId;
+            if (active) {
+              link.setAttribute("aria-current", "location");
+              link.classList.add("bg-primary", "text-on-primary");
+              link.classList.remove("text-on-surface-variant");
+            } else {
+              link.removeAttribute("aria-current");
+              link.classList.remove("bg-primary", "text-on-primary");
+              link.classList.add("text-on-surface-variant");
+            }
+          });
+        }
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            visible[entry.target.id] = entry.isIntersecting ? entry.intersectionRatio : 0;
+          });
+          paintNav();
+        }, { rootMargin: "-28% 0px -55% 0px", threshold: [0, 0.1, 0.25, 0.5, 0.75] });
+        sections.forEach(function (section) { observer.observe(section); });
+      }
+    })();
+  </script>
+</body>
+</html>
